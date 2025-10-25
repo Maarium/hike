@@ -1,0 +1,70 @@
+.hiker-container{
+    background: #0B1D26;
+    max-width: 100%;
+    display: flex;
+   justify-content: space-between;
+    padding: 64px 80px;  
+}
+.hiker-left{
+    width: 50%;
+    height: 439px;
+    position: relative; 
+}
+ #counting{
+    position: absolute;
+margin: 0;
+color: #FFFFFF;
+top: 0;
+font-weight: 700;
+font-size: 240px;
+opacity: 0.5;
+}
+.card-text{
+position: absolute;
+top: 141px;
+left: 150px;
+color: #FFFFFF;
+width: 330px;
+}
+#yellow-title{
+display: flex;
+gap: 10px;
+align-items: center;
+font-weight: 800;
+margin: 0;
+font-size: 18px;
+color: #FBD784;
+text-transform: uppercase;
+}
+h1{
+font-weight: 600;
+font-size: 34px;
+padding-top: 27px;
+padding-bottom: 27px;
+margin: 0;
+}
+#desc{
+font-weight: 700;
+font-size: 18px;
+margin: 0;
+}
+#read{
+    display: flex;
+    align-items: center;
+font-weight: 700;
+font-size: 18px;
+gap: 10px;
+color: #FFFFFF;
+background: none;
+border: none;
+margin-top: 27px;
+padding: 0;
+
+}
+.hiker-right{
+    width: 50%;
+}
+.hiker-right img{
+    width: 100%;
+    height: 720px;
+}

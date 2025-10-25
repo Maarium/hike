@@ -1,0 +1,32 @@
+.navbar{
+    background: none;
+    color: #FFFFFF;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 64px 80px;
+}
+.navbar ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.navbar a{
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 18px;
+}
+.navbar button{
+    width: 98px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    border: none;
+    background: none;
+    color: #FFFFFF;
+    font-family: Gilroy;
+font-weight: 700;
+font-size: 17px;
+}

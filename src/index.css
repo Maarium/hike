@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+      background: url('/public/images/bg-hero.png');
+      background-repeat: no-repeat;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      /* @font-face {
+  font-family: "Chronicle Display";
+  src: url("/font/Chronicle/Display/Semibold.otf") ;
+} */
+
+}
+
